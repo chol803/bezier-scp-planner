@@ -18,7 +18,7 @@ OBSTACLES = [
 ]
 EXTENT = np.array([[-46.0, 18.0], [-106.0, 6.0], [-16.0, 16.0]])
 SETTLED = 0.1  # stop once an iteration moves the trajectory by less than this [m]
-FIRST_MS, STEP_MS, LAST_MS = 1200, 700, 2200
+FIRST_MS, STEP_MS, LAST_MS = 800, 470, 1000
 
 
 def draw(ax, obstacles, guess, path) -> None:
